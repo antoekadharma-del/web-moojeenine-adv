@@ -1,0 +1,6 @@
+{
+  "name": "moojeenine.adv",
+  "description": "Landing page profesional untuk agensi percetakan rumahan moojeenine.adv dengan desain elegan bernuansa oranye dan putih gading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
